@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbie's Profile</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+      background-color: lightgray;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      padding: 20;
+      text-align: center;
+      background: url ('https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1350&q=80') center/cover repeat;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    header::before
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 182, 193, 0.4);
+    }
+
+    header h2 {
+      margin: 0;
+      position: relative;
+      z-index: 1;
+      font-size: 2.5em;
+      font-family: 'Brush Script MT', cursive;
+      background: linear-gradient(270deg, red, orange, yellow, green, blue, indigo, violet);
+      background-size: 1400% 1400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbow 10s ease infinite;
+    }
+
+    @keyframes rainbow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav {
+      background-color: #d2f4de;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #003d4d;
+      font-size: 16px;
+      padding: 6px 12px;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+      background-color: #5bc0de;
+    }
+
+    section {
+      padding: 60px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    #home {
+      background-color: lightgray;
+      text-align: center;
+    }
+
+    #home img {
+      width: 220px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      margin-top: 20px;
+    }
+
+    #home h2 {
+      margin-top: 20px;
+      font-family: 'Bold', sans-serif;
+      color: black;
+    }
+
+    #home p {
+      max-width: 600px;
+      margin: 15px auto;
+      font-size: 18px;
+      color: #333;
+      font-family:'Cursive', sans-serif;
+    }
+
+    section h1 {
+      color: #004d40;
+    }
+
+    
+    .social-icons {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .social-icons a img {
+       width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 2px solid white; /* white frame */
+      box-shadow: 0 0 6px rgba(0,0,0,0.3);
+      background-color: #fff;
+      transition: transform 0.3s, opacity 0.3s, box-shadow 0.3s;
+    }
+
+    .social-icons a img:hover {
+      transform: scale(1.2);
+      opacity: 0.8;
+      box-shadow: 0 0 10px pink;
+    }
+
+    
+    .scroll-box {
+      display: flex;
+      gap: 20px;
+      padding: 10px;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .scroll-inner {
+      display: flex;
+      gap: 20px;
+      animation: scroll 20s linear infinite;
+    }
+
+    @keyframes scroll {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .item {
+      flex: 0 0 auto;
+      width: 280px;
+      text-align: center;
+    }
+
+    .item img {
+      width: 100%;
+      border-radius: 10px;
+      border: 5px solid #fff;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Barbie Lubay</h2>
+  <div class="social-icons">
+    <a href="https://www.facebook.com/share/17VZwk65Gv/" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+    <a href="https://www.instagram.com/brbie3e?igsh=ZHl3amwwOWNyaGR1" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+
+  </div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#resume">Resume</a>
+<a href="#works">Works</a>
+</nav>
+
+<section id="home">
+  <img src="IMG_20250822_092823_688@-1421383035.jpg" alt="Barbie's Photo">
+  <h2>Hi! Barbie here</h2>
+  <p>Let me tell you about myself!!</p>
+</section>
+
+
+<section id="about">
+  <h1>About</h1>
+  <p style="max-width: 600px; margin: 10px auto; font-size: 18px; color: #333; line-height: 1.6; text-align: center;">
+    Hi! I'm <b>Barbie Lubay</b> a cheerful and curious person who loves to enjoy life in simple ways!   
+    I like sleeping (a lot!), reading books, listening to music, and spending time with my friends.  
+    I enjoy relaxing moments but also love discovering new things and expressing my creativity.  
+    I believe that every day is a chance to smile, learn, and make happy memories! 
+  </p>
+</section>
+
+<section id="works">
+  <h1>Works</h1>
+  <div class="scroll-box">
+    <div class="scroll-inner">
+      <div class="item"><img src="https://drive.google.com/file/d/1TREw01BMZ9q1Q7C61vS3qTQc9a58C1b2/view?usp=drivesdk"><p><b>Lab Examination</b></p></div>
+     
+    </div>
+  </div>
+  
+  
+<section id="certificates">
+  <h1>Certificates</h1>
+  <div class="scroll-box">
+    <div class="scroll-inner">
+      <div class="item"><img src="Messenger_creation_2B84C66C-0F89-4FD3-A190-9DC4839FBF89.jpeg"><p><b>Recognition</b></p></div>
+      
+    </div>
+  </div>
+</section>
+
+<section id="resume"><h1>Resume</h1><!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <title>Student Resume</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e9f7ef;
+      margin: 0;
+      padding: 0;
+    }
+    .resume-container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      border-radius: 10px;
+    }
+    .profile {
+      display: flex;
+      align-items: center;
+    }
+    .profile img {
+      width: 130px;
+      height: 130px;
+      
+      object-fit: cover;
+      
+      
+      margin-right: 20px;
+      border: 2px solid #28a745;
+    }
+    h1 {
+      margin-bottom: 5px;
+      color: #2e7d32;
+    }
+    h2 {
+      color: #28a745;
+      border-bottom: 2px solid #c8e6c9;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style-type: square;
+      padding-left: 20px;
+    }
+    .section {
+      margin-top: 20px;
+    }
+    p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <div class="profile">
+      <img src="https://via.placeholder.com/130" alt="Student Photo">
+      <div>
+        <h1>Lubay, Barbie O.</h1>
+        <li>Email: lubaybarbie810
+        @gmail.com</li>
+        <li>Phone: 0948-427-9274</li>
+        <li> Bacoor Cavite, Philippines </>
+       </div>
+   
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>Basic Computer Programming</li>
+        <li>Singing</li>
+        <li></li>
+      </ul>
+    </div>
+    
+    
+     <div class="section">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Sleeping</li>
+        <li>Reading wattpad</li>
+        <li>Watching Movies</li>
+       <li> Play Games </li>
+     
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Kindergarten:</strong> Mother Mary Helping Home School (2012 - 2013)</li>
+        <li><strong>Elementary:</strong> SHIVES Elementary School (2013- 2019)</li>
+        <li><strong>Junior High School:</strong> City of Bacoor Nation High School (2020 - 2025)</li>
+        <li><strong>Senior High School:</strong> Senior High School in Sanicolas (2025- 2026)</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html></section>
+
+</body>
+</html>
